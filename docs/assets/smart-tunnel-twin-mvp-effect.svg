@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Smart Tunnel Twin MVP concept interface</title>
+<desc id="desc">A conceptual dark cyan-blue digital twin tunnel interface with a resource tree, a three-dimensional tunnel viewport, and a resource inspector. It is a design illustration, not a product screenshot.</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#071b2e"/><stop offset="1" stop-color="#030b15"/></linearGradient>
+  <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#0d2a43" stop-opacity=".97"/><stop offset="1" stop-color="#071725" stop-opacity=".97"/></linearGradient>
+  <linearGradient id="road" x2="0" y2="1"><stop stop-color="#31495b"/><stop offset="1" stop-color="#091a28"/></linearGradient>
+  <linearGradient id="tunnel" x2="0" y2="1"><stop stop-color="#27465d"/><stop offset=".6" stop-color="#122d43"/><stop offset="1" stop-color="#0a1c2c"/></linearGradient>
+  <linearGradient id="glow" x2="1"><stop stop-color="#00b8ef" stop-opacity=".12"/><stop offset=".5" stop-color="#42eaff" stop-opacity=".9"/><stop offset="1" stop-color="#00b8ef" stop-opacity=".12"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="shine"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#1b6487" stroke-opacity=".22" stroke-width="1"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<rect width="1600" height="68" fill="#07182a" stroke="#1c6686"/>
+<path d="M0 67H1600" stroke="#06c5f4" stroke-width="2" opacity=".8" filter="url(#shine)"/>
+<path d="M29 19L50 49H39L29 34L19 49H8Z" fill="#13b9ef"/><text x="67" y="31" fill="#eaf9ff" font-size="25" font-weight="700" font-family="Arial,sans-serif">SMART TUNNEL TWIN</text>
+<text x="68" y="51" fill="#73a9c5" font-size="11" letter-spacing="2" font-family="Arial,sans-serif">三维全息隧道 · MVP CONCEPT</text>
+<g font-family="Arial,'Microsoft YaHei',sans-serif" font-size="14" fill="#b7d5e7">
+<rect x="630" y="15" width="138" height="39" rx="8" fill="#0e3c5a" stroke="#1abfe9"/><text x="665" y="40" fill="#7ceeff" font-weight="700">场景展示</text>
+<rect x="780" y="15" width="138" height="39" rx="8" fill="#0b263b" stroke="#24516c"/><text x="811" y="40">资源管理</text>
+<rect x="930" y="15" width="138" height="39" rx="8" fill="#0b263b" stroke="#24516c"/><text x="960" y="40">系统设置</text>
+<text x="1370" y="41" fill="#83b7d1">SMART TUNNEL / DEMO</text>
+</g>
+<!-- central tunnel viewport -->
+<rect x="290" y="82" width="1020" height="780" fill="#061422"/>
+<rect x="290" y="82" width="1020" height="780" fill="url(#grid)"/>
+<path d="M315 670V380Q800 -18 1285 380V670Z" fill="url(#tunnel)" stroke="#168bb7" stroke-width="3"/>
+<path d="M351 660V391Q800 71 1249 391V660" fill="none" stroke="#2fdcff" stroke-opacity=".35" stroke-width="16" filter="url(#blur)"/>
+<path d="M351 660V391Q800 71 1249 391V660" fill="none" stroke="#24bfe9" stroke-width="4" opacity=".8"/>
+<path d="M375 652V403Q800 112 1225 403V652" fill="none" stroke="#5a8298" stroke-width="1.5" stroke-dasharray="8 12"/>
+<!-- tunnel ribs -->
+<g fill="none" stroke="#7698aa" stroke-opacity=".45" stroke-width="2">
+<path d="M400 652V414Q800 146 1200 414V652"/>
+<path d="M455 652V428Q800 182 1145 428V652"/>
+<path d="M510 652V446Q800 220 1090 446V652"/>
+<path d="M565 652V465Q800 257 1035 465V652"/>
+<path d="M620 652V490Q800 297 980 490V652"/>
+<path d="M675 652V518Q800 335 925 518V652"/>
+</g>
+<!-- lights -->
+<g fill="#a2f5ff" filter="url(#shine)">
+<path d="M435 378l56 -28 8 9 -58 31Z"/><path d="M1110 359l55 28 -6 11 -60 -29Z"/>
+<path d="M548 300l44 -19 6 9 -45 22Z"/><path d="M1008 281l45 19 -5 10 -48 -22Z"/>
+<path d="M704 231l40 -8 3 9 -41 11Z"/><path d="M856 222l42 8 -2 10 -43 -10Z"/>
+</g>
+<!-- road -->
+<path d="M365 660L590 475H1010L1235 660V862H365Z" fill="url(#road)" stroke="#3b7793" stroke-width="2"/>
+<path d="M800 480V860" stroke="#34d8ff" stroke-width="4" stroke-dasharray="26 19" filter="url(#shine)"/>
+<path d="M592 477L470 860M1008 477L1130 860" stroke="#a8e8f7" stroke-width="3" stroke-dasharray="18 17" opacity=".8"/>
+<path d="M690 483L640 860M910 483L960 860" stroke="#238cb9" stroke-width="2" stroke-dasharray="14 16" opacity=".8"/>
+<path d="M365 660L590 475M1235 660L1010 475" stroke="#29bfe8" stroke-width="3" filter="url(#shine)"/>
+<!-- cars -->
+<g filter="url(#shine)">
+<g transform="translate(685 610) scale(1.2)"><path d="M0 18L13 0H52L66 18L61 49H5Z" fill="#dce8f2" stroke="#3be3ff" stroke-width="2"/><path d="M15 5H48L57 19H7Z" fill="#193e58"/><rect x="25" y="37" width="18" height="5" rx="1" fill="#2388be"/></g>
+<g transform="translate(918 645) scale(1.35)"><path d="M0 18L13 0H52L66 18L61 49H5Z" fill="#2c83c6" stroke="#43dfff" stroke-width="2"/><path d="M15 5H48L57 19H7Z" fill="#102d48"/><rect x="25" y="37" width="18" height="5" rx="1" fill="#75dff1"/></g>
+<g transform="translate(790 530) scale(.72)"><path d="M0 18L13 0H52L66 18L61 49H5Z" fill="#c49b36" stroke="#ffe28b" stroke-width="2"/><path d="M15 5H48L57 19H7Z" fill="#31485a"/></g>
+<g transform="translate(565 540) scale(.8)"><path d="M0 18L13 0H52L66 18L61 49H5Z" fill="#d54c43" stroke="#ff9a84" stroke-width="2"/><path d="M15 5H48L57 19H7Z" fill="#253d53"/></g>
+</g>
+<!-- HUD lane paths -->
+<g fill="none" stroke="#00c9ff" stroke-width="2" opacity=".7" filter="url(#shine)">
+<path d="M800 830L800 750L800 670L800 600L800 550"/>
+<path d="M1050 830L1028 745L1005 670L978 605"/>
+<path d="M560 830L585 745L610 670L640 605"/>
+</g>
+<!-- left resource panel -->
+<rect x="16" y="91" width="256" height="735" rx="12" fill="url(#panel)" stroke="#147ca5" stroke-width="2"/>
+<path d="M16 126H272" stroke="#1e8ab0"/><text x="36" y="119" fill="#dff7ff" font-size="18" font-weight="700" font-family="Arial,'Microsoft YaHei',sans-serif">资源树</text>
+<rect x="32" y="143" width="224" height="36" rx="6" fill="#061725" stroke="#25516b"/><text x="49" y="167" fill="#678ea8" font-size="13">⌕ 搜索资源</text>
+<g font-family="Arial,'Microsoft YaHei',sans-serif" font-size="14" fill="#b8d9e9">
+<text x="39" y="216" fill="#7edfff">▾  三维场景</text>
+<text x="64" y="252">☑  隧道模型 (GLB)</text>
+<text x="64" y="288">☑  周边实景 (3D Tiles)</text>
+<text x="64" y="324">☑  地形与道路</text>
+<text x="39" y="374" fill="#7edfff">▾  场景资源</text>
+<text x="64" y="410">☑  道路设施</text>
+<text x="64" y="446">☑  设备模型</text>
+<text x="64" y="482">☑  辅助标注</text>
+<text x="39" y="533" fill="#7edfff">▾  视图控制</text>
+<text x="64" y="569">◉  显示 / 隐藏</text>
+<text x="64" y="605">◎  定位到资源</text>
+<text x="64" y="641">×  移除资源</text>
+</g>
+<g fill="#0d739e"><rect x="40" y="235" width="15" height="15" rx="3"/><rect x="40" y="271" width="15" height="15" rx="3"/><rect x="40" y="307" width="15" height="15" rx="3"/></g>
+<!-- right properties panel -->
+<rect x="1327" y="91" width="257" height="735" rx="12" fill="url(#panel)" stroke="#147ca5" stroke-width="2"/>
+<text x="1350" y="119" fill="#dff7ff" font-size="18" font-weight="700" font-family="Arial,'Microsoft YaHei',sans-serif">属性检查器</text>
+<path d="M1327 135H1584" stroke="#1e8ab0"/>
+<text x="1350" y="175" fill="#50d9f2" font-size="12" letter-spacing="2">SELECTED ASSET</text>
+<rect x="1345" y="192" width="220" height="80" rx="7" fill="#0a2032" stroke="#245976"/>
+<rect x="1362" y="209" width="48" height="45" rx="6" fill="#104661"/><text x="1371" y="237" fill="#68e9ff" font-size="17" font-weight="700">GLB</text>
+<text x="1423" y="222" fill="#e0f4ff" font-size="14">隧道模型</text><text x="1423" y="244" fill="#6f9cb7" font-size="11">tunnel-shell.glb</text>
+<g font-family="Arial,'Microsoft YaHei',sans-serif" font-size="12">
+<text x="1350" y="315" fill="#7f9db4">资源类型</text><text x="1520" y="315" fill="#d9edf8" text-anchor="end">GLB</text>
+<path d="M1348 329H1565" stroke="#1e3c52"/>
+<text x="1350" y="357" fill="#7f9db4">经度</text><text x="1560" y="357" fill="#d9edf8" text-anchor="end">108.939800</text>
+<path d="M1348 371H1565" stroke="#1e3c52"/>
+<text x="1350" y="399" fill="#7f9db4">纬度</text><text x="1560" y="399" fill="#d9edf8" text-anchor="end">34.341600</text>
+<path d="M1348 413H1565" stroke="#1e3c52"/>
+<text x="1350" y="441" fill="#7f9db4">高程</text><text x="1560" y="441" fill="#d9edf8" text-anchor="end">0.0 m</text>
+<path d="M1348 455H1565" stroke="#1e3c52"/>
+<text x="1350" y="483" fill="#7f9db4">缩放</text><text x="1560" y="483" fill="#d9edf8" text-anchor="end">1.00</text>
+</g>
+<rect x="1348" y="520" width="217" height="38" rx="7" fill="#0b5d83" stroke="#1ca7d1"/><text x="1405" y="544" fill="#ddfaff" font-size="13" font-family="Arial,'Microsoft YaHei',sans-serif">定位到资源</text>
+<text x="1350" y="603" fill="#50d9f2" font-size="12" letter-spacing="2">LOADING STATUS</text>
+<rect x="1348" y="619" width="217" height="76" rx="7" fill="#081a29" stroke="#25475d"/>
+<circle cx="1365" cy="644" r="5" fill="#33d6a4"/><text x="1380" y="648" fill="#a5c2d3" font-size="12" font-family="Arial,'Microsoft YaHei',sans-serif">场景引擎已就绪</text>
+<text x="1360" y="675" fill="#648aa4" font-size="10" font-family="Arial,'Microsoft YaHei',sans-serif">等待加载 GLB 或 3D Tiles</text>
+<!-- bottom status strip -->
+<rect x="350" y="790" width="900" height="52" rx="10" fill="#061a2bdc" stroke="#1884ad"/>
+<g font-family="Arial,'Microsoft YaHei',sans-serif">
+<text x="380" y="812" fill="#6e9ab4" font-size="10">SCENE</text><text x="380" y="832" fill="#e1f7ff" font-size="14">三维隧道场景</text>
+<path d="M555 799V833M775 799V833M995 799V833" stroke="#1b526d"/>
+<text x="590" y="812" fill="#6e9ab4" font-size="10">ASSETS</text><text x="590" y="832" fill="#e1f7ff" font-size="14">GLB + 3D Tiles</text>
+<text x="810" y="812" fill="#6e9ab4" font-size="10">VIEW</text><text x="810" y="832" fill="#4ee4ff" font-size="14">3D SCENE READY</text>
+<text x="1030" y="812" fill="#6e9ab4" font-size="10">MVP SCOPE</text><text x="1030" y="832" fill="#e1f7ff" font-size="14">资源加载与管理</text>
+</g>
+<text x="800" y="885" fill="#45657d" text-anchor="middle" font-size="10" font-family="Arial,sans-serif">CONCEPT DESIGN ONLY · NOT A RUNTIME SCREENSHOT</text>
+</svg>
