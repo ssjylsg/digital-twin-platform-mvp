@@ -611,9 +611,6 @@ button:disabled {
   overflow-wrap: anywhere;
 }
 
-.cesium-viewer-bottom {
-  display: none;
-}
 
 @media (max-width: 1050px) {
   .workspace {
